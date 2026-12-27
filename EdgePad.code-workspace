@@ -1,0 +1,26 @@
+{
+  "folders": [{"name": "EdgePad", "path": "Source"}],
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "EdgePad: Build",
+        "type": "process",
+        "command": "/bin/sh",
+        "args": ["build.sh"],
+        "options": {"cwd": "${workspaceFolder:EdgePad}"},
+        "group": {"kind": "build", "isDefault": true},
+        "problemMatcher": "$gcc"
+      },
+      {
+        "label": "EdgePad: Test",
+        "type": "process",
+        "command": "/bin/sh",
+        "args": ["-ec", "tmp=$(mktemp -d); clang tests.c -o \"$tmp/tests\" && \"$tmp/tests\""],
+        "options": {"cwd": "${workspaceFolder:EdgePad}"},
+        "group": {"kind": "test", "isDefault": true},
+        "problemMatcher": "$gcc"
+      }
+    ]
+  }
+}

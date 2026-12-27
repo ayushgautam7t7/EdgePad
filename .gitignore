@@ -1,0 +1,10 @@
+.DS_Store
+*.app/
+*.dSYM/
+*.o
+/EdgePad.png
+/build/
+.env
+.env.*
+*.p12
+*.mobileprovision
