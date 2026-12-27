@@ -1,5 +1,7 @@
 # EdgePad
 
+**[Download EdgePad v1.4 for Mac (.dmg)](https://github.com/ayushgautam7t7/EdgePad/releases/download/v1.4/EdgePad-1.4-universal.dmg)** · [Release notes and SHA-256 checksum](https://github.com/ayushgautam7t7/EdgePad/releases/tag/v1.4)
+
 Hold **either Command key (⌘)** to turn your Mac trackpad into brightness, volume, and playback controls. EdgePad shows a map of the controls and holds the pointer still. Release Command to return to normal tracking.
 
 | One-finger gesture while holding ⌘ | Action |
@@ -9,6 +11,17 @@ Hold **either Command key (⌘)** to turn your Mac trackpad into brightness, vol
 | Tap the top-left third | Previous track |
 | Tap the top-center third | Play or pause |
 | Tap the top-right third | Next track |
+
+## Install from the DMG
+
+The universal app targets macOS 13 or later on Apple silicon and Intel Macs. Testing was on Apple silicon. Intel hardware and older macOS versions are unverified.
+
+1. Quit any older copy of EdgePad. Open the downloaded DMG and drag **EdgePad** into **Applications**.
+2. Eject the disk image and open **EdgePad** from Applications.
+3. Click **Allow Accessibility**. In **System Settings → Privacy & Security**, enable EdgePad under **Accessibility** or **Device Control and Data Access**. If needed, click **+** and select the app in Applications.
+4. [Try the controls](#try-it). You can reopen settings from the menu bar icon.
+
+**First launch:** EdgePad is locally signed and has not been notarized by Apple. macOS may block it. Check the download against the release checksum and review [Apple’s guidance](https://support.apple.com/en-us/102445) before deciding whether to open it.
 
 ## Install from source
 
@@ -63,7 +76,7 @@ EdgePad ignores multi-finger gestures. It leaves clicks and scrolling to macOS. 
 
 ### Update or uninstall
 
-To update, quit EdgePad, run `git pull --ff-only` and `sh Source/build.sh` inside the cloned folder, then replace the app in Applications. Recheck its permission after opening the new build.
+For a DMG installation, quit EdgePad and replace it with the copy from the [latest release](https://github.com/ayushgautam7t7/EdgePad/releases/latest). For a source installation, quit EdgePad, run `git pull --ff-only` and `sh Source/build.sh` inside the cloned folder, then replace the app in Applications. Recheck its permission after opening the new build.
 
 To uninstall, quit EdgePad, remove its permission entry, and move EdgePad.app to the Trash.
 
